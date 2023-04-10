@@ -9,5 +9,7 @@ In CosmWasm items 2. and 3. need to be handled. Clients are maintained by the ch
 
 ## Connection creation
 
-Abstract creates channels between chains 
+Abstract creates channels between chains and stores these to be used as partial keys.
+
+On the host side the following state is stored:  
 
